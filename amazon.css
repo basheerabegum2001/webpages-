@@ -1,0 +1,158 @@
+   body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        /* HEADER TOP BAR */
+        #header {
+            background-color: #131921;
+            color: white;
+            padding: 10px 20px;
+            display: flex;
+            align-items: center;
+            gap: 75px;
+        }
+
+        #header i {
+            font-size: 26px;
+        }
+
+        #header select,
+        #header input {
+            height: 35px;
+            border-radius: 5px;
+            border: none;
+            padding: 0 10px;
+        }
+
+        #header input {
+            width: 350px;
+        }
+
+        .header-links {
+            color: white;
+            font-size: 14px;
+            padding: 0 10px;
+            cursor: pointer;
+        }
+
+        /* NAVIGATION BAR */
+        #frstbox {
+            background-color: #232f3e;
+            padding: 12px 20px;
+        }
+
+        #menu {
+            display: flex;
+            align-items: center;
+            color: white;
+            gap: 40px;
+            font-size: 15px;
+        }
+
+        #menu ul {
+            display: flex;
+            list-style: none;
+            gap: 20px;
+            margin-left: 20px;
+        }
+
+        #menu li {
+            cursor: pointer;
+        }
+
+        /* IMAGE SECTION */
+.product-container {
+    display: flex;
+    gap: 45px;
+    padding: 30px;
+}
+
+.product-card {
+    width: 350px;
+    padding: 12px;
+    border: 1px solid #d0d0d0;
+    border-radius: 5px;
+    background: white;
+}
+
+.product-card h4 {
+    font-size: 14px;
+    margin: 10px 0;
+    line-height: 18px;
+}
+
+.main-img {
+    width: 100%;
+    height: 180px;
+    object-fit: contain;
+}
+
+.price {
+    font-size: 18px;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+.mrp {
+    font-size: 13px;
+    color: #666;
+    text-decoration: line-through;
+}
+
+.thumb-row {
+    display: flex;
+    gap: 5px;
+    justify-content: center;
+    margin-top: 10px;
+}
+
+.thumb-row img {
+    width: 65px;
+    height: 65px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    object-fit: contain;
+    cursor: pointer;
+}
+    /*Amazon slider*/
+.amazon-slider {
+    width: 100%;
+    background: #fff;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.amazon-slider h3 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.slider-box {
+    display: flex;
+    gap: 25px;
+    overflow-x: auto;
+    padding-bottom: 10px;
+}
+
+.slider-box img {
+    height: 120px;
+    object-fit: contain;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.slider-box img:hover {
+    transform: scale(1.05);
+}
+
+/* Hide scrollbar (optional) */
+.slider-box::-webkit-scrollbar {
+    height: 6px;
+}
+.slider-box::-webkit-scrollbar-thumb {
+    background: #ccc;
+    border-radius: 10px;
+}
