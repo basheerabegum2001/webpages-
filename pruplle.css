@@ -1,0 +1,120 @@
+ /* TOP OFFER BAR */
+        .top-offer {
+            background: #e91e63;
+            color: white;
+            padding: 8px 0;
+            text-align: center;
+            font-weight: 600;
+        }
+
+        /* SECOND HEADER BAR */
+        .header-links {
+            background: #f8f8f8;
+            padding: 8px 0;
+            border-bottom: 1px solid #ddd;
+        }
+
+        .header-links ul {
+            margin: 0;
+            display: flex;
+            gap: 20px;
+            justify-content: flex-end;
+            list-style: none;
+        }
+
+        /* CATEGORY MENU */
+        .menu-bar ul {
+            margin: 0;
+            padding: 15px 0;
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            list-style: none;
+            font-size: 18px;
+            font-weight: 600;
+        }
+
+        /* PRODUCT SLIDER */
+        .product-slider {
+            position: relative;
+            padding: 20px;
+        }
+
+        .product-container {
+            display: flex;
+            gap: 15px;
+            overflow-x: auto;
+            scroll-behavior: smooth;
+            padding: 10px 0;
+        }
+
+        .product-card {
+            min-width: 220px;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            padding: 10px;
+            background: white;
+        }
+
+        .product-card img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        .prev-btn, .next-btn {
+            position: absolute;
+            top: 40%;
+            padding: 10px;
+            background: black;
+            color: white;
+            border: none;
+            font-size: 20px;
+            border-radius: 50%;
+            cursor: pointer;
+        }
+
+        .prev-btn { left: 0; }
+        .next-btn { right: 0; }
+
+        /* OFFER BANNER */
+        .offer-banner {
+            background: #ffe4ea;
+            padding: 15px;
+            margin: 30px auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            width: 90%;
+            border-radius: 10px;
+            font-weight: bold;
+        }
+
+        .shop-btn {
+            background: #d81b60;
+            color: white;
+            padding: 8px 20px;
+            border: none;
+            border-radius: 5px;
+        }
+
+        /* FOOTER */
+        .footer {
+            background: #111;
+            color: #fff;
+            padding: 40px 0;
+            display: flex;
+            justify-content: center;
+            gap: 80px;
+        }
+
+        .footer-col h4 {
+            margin-bottom: 15px;
+            font-size: 20px;
+        }
+
+        .footer-col a {
+            display: block;
+            color: #bbb;
+            text-decoration: none;
+            margin-bottom: 8px;
+        }
